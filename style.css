@@ -1,0 +1,365 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #10131c;
+    color: #ffffff;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Header */
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 32px;
+    color: #63b3ed;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #aab3c5;
+}
+
+/* Overall Progress */
+
+.progress-card {
+    background: #1c2230;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    border: 1px solid #30394b;
+}
+
+.progress-card h2 {
+    margin-bottom: 20px;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.progress-info h3 {
+    color: #63b3ed;
+}
+
+.progress-info span {
+    color: #38d9a9;
+    font-weight: bold;
+}
+
+.progress-bar {
+    height: 12px;
+    background: #353d50;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.progress-bar div {
+    height: 100%;
+    width: 0%;
+    background: #38bdf8;
+    transition: width 0.3s ease;
+}
+
+.progress-card p {
+    color: #aab3c5;
+    font-size: 14px;
+}
+
+/* Add Module Section */
+
+.add-module-section {
+    background: #1c2230;
+    padding: 22px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    border: 1px solid #30394b;
+}
+
+.add-module-section h2 {
+    color: #63b3ed;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.add-module-form {
+    display: flex;
+    gap: 10px;
+}
+
+.add-module-form input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #30394b;
+    background: #272f40;
+    color: white;
+    outline: none;
+    font-size: 14px;
+}
+
+.add-module-form input:focus {
+    border-color: #38bdf8;
+}
+
+.add-module-form button {
+    padding: 12px 18px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.add-module-form button:hover {
+    background: #1d4ed8;
+}
+
+/* Module Cards */
+
+.module {
+    background: #1c2230;
+    padding: 22px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    border: 1px solid #30394b;
+}
+
+.module-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.module-header h2 {
+    color: #63b3ed;
+    font-size: 20px;
+}
+
+.module-count {
+    color: #38d9a9;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Topics */
+
+.topic {
+    background: #272f40;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+}
+
+.topic label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.topic input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #38d9a9;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.topic.completed label {
+    color: #38d9a9;
+    text-decoration: line-through;
+}
+
+/* Add Topic Section */
+
+.add-topic-section {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.add-topic-section input {
+    flex: 1;
+    padding: 11px;
+    border-radius: 6px;
+    border: 1px solid #30394b;
+    background: #171d29;
+    color: white;
+    outline: none;
+}
+
+.add-topic-section input:focus {
+    border-color: #38bdf8;
+}
+
+.add-topic-btn {
+    padding: 10px 15px;
+    background: #059669;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.add-topic-btn:hover {
+    background: #047857;
+}
+
+/* Module File Upload */
+
+.file-section {
+    margin-top: 22px;
+    padding: 18px;
+    background: #171d29;
+    border-radius: 8px;
+    border: 1px solid #30394b;
+}
+
+.file-section h3 {
+    color: #63b3ed;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.upload-btn {
+    display: inline-block;
+    padding: 10px 15px;
+    background: #2563eb;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.upload-btn:hover {
+    background: #1d4ed8;
+}
+
+.file-input {
+    display: none;
+}
+
+/* Uploaded Files */
+
+.file-list {
+    margin-top: 15px;
+}
+
+.file-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    background: #272f40;
+    padding: 12px;
+    border-radius: 6px;
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+.file-name {
+    overflow-wrap: anywhere;
+}
+
+.file-actions {
+    display: flex;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.download-btn {
+    background: #059669;
+    color: white;
+    padding: 7px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.download-btn:hover {
+    background: #047857;
+}
+
+.delete-btn {
+    background: #dc2626;
+    color: white;
+    padding: 7px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background: #b91c1c;
+}
+
+.empty-files {
+    color: #8994a8;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    color: #8994a8;
+    padding: 25px;
+}
+
+/* Responsive */
+
+@media(max-width: 600px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    .module {
+        padding: 15px;
+    }
+
+    .module-header h2 {
+        font-size: 16px;
+    }
+
+    .file-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .file-actions {
+        margin-top: 5px;
+    }
+
+    .add-module-form,
+    .add-topic-section {
+        flex-direction: column;
+    }
+
+}

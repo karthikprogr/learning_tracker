@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Django Learning Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🐍 Django Learning Tracker</h1>
+            <p>Track your Django learning journey step by step.</p>
+        </header>
+
+        <!-- Overall Progress -->
+
+        <section class="progress-card">
+
+            <h2>Overall Django Course Progress</h2>
+
+            <div class="progress-info">
+                <h3 id="overallCount">10/60</h3>
+                <span id="percentage">17%</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="overallBar"></div>
+            </div>
+
+            <p>Your progress will increase as you complete each topic.</p>
+
+        </section>
+
+        <!-- Add New Module -->
+
+        <section class="add-module-section">
+
+            <h2>➕ Add New Module</h2>
+
+            <div class="add-module-form">
+
+                <input
+                    type="text"
+                    id="moduleName"
+                    placeholder="Enter module name"
+                >
+
+                <button id="addModuleBtn">
+                    + Add Module
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Modules -->
+
+        <main id="modulesContainer"></main>
+
+        <footer>
+            <p>Keep Learning. Keep Building. 🚀</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
